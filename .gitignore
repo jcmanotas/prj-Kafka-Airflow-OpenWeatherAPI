@@ -1,0 +1,21 @@
+# Secrets — NUNCA commitear
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Docker
+.docker/
+
+# Airflow
+logs/
+airflow/logs/
+
+# IDEs
+.vscode/settings.json
+.idea/
+*.swp

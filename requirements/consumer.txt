@@ -1,0 +1,5 @@
+# consumer — sqlite3 es stdlib de Python, no requiere instalación
+confluent-kafka==2.3.0
+python-dotenv==1.0.0
+structlog==24.1.0
+pydantic==2.6.1

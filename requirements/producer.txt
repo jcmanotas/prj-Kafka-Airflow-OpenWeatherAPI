@@ -1,0 +1,6 @@
+# producer — todas las dependencias explícitas
+confluent-kafka==2.3.0
+python-dotenv==1.0.0
+structlog==24.1.0
+tenacity==8.2.3
+requests==2.31.0

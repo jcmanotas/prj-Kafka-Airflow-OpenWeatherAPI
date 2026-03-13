@@ -1,0 +1,5 @@
+# base.txt — shared across services
+confluent-kafka==2.3.0
+python-dotenv==1.0.0
+structlog==24.1.0
+tenacity==8.2.3

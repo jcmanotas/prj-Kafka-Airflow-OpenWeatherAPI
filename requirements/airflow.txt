@@ -1,0 +1,6 @@
+# airflow — todas las dependencias explícitas
+apache-airflow==2.8.1
+apache-airflow-providers-http==4.9.0
+confluent-kafka==2.3.0
+requests==2.31.0
+structlog==24.1.0
